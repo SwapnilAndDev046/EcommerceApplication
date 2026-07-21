@@ -2,7 +2,7 @@
 
 A robust **Ecommerce REST API** built using **Java 17** and **Spring Boot 4**. The application provides secure authentication using JWT, product management, shopping cart functionality, and order processing with MySQL as the database.
 
-This project was migrated from a Python Flask implementation to a scalable Spring Boot architecture following RESTful API principles.
+
 
 ---
 
