@@ -58,7 +58,7 @@ src
 
 Before running the project, make sure you have installed:
 
-- Java JDK 21+
+- Java JDK 17+
 - Maven
 - MySQL Server
 - Git (optional)
