@@ -10,8 +10,8 @@ This project was migrated from a Python Flask implementation to a scalable Sprin
 
 | Technology | Version |
 |------------|---------|
-| Java | 21 |
-| Spring Boot | 3.2.1 |
+| Java | 17 |
+| Spring Boot | 4.0.7 |
 | Spring Security | Latest |
 | JWT | JSON Web Tokens |
 | MySQL | 8+ |
