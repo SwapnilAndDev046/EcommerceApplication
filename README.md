@@ -312,6 +312,6 @@ You can test the REST APIs using:
 
 # 👨‍💻 Author
 
-**Swapnil Andev**
+**Swapnil Devkate**
 
 If you found this project useful, feel free to ⭐ the repository.
